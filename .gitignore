@@ -1,0 +1,9 @@
+# Ignore large dataset files
+dataset/candidates.jsonl
+dataset/candidates.jsonl.gz
+submission.csv
+
+# Ignore python cache
+__pycache__/
+*.pyc
+src/__pycache__/

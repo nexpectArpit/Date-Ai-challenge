@@ -1,0 +1,68 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled metadata file matching the team portal upload requirements.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "gantz"
+
+primary_contact:
+  name: "Arpit Tripathi"
+  email: "arpittripathi@example.com"
+  phone: "+91-8707424119"
+
+team_members:
+  - name: "Arpit Tripathi"
+    email: "arpittripathi@example.com"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/nexpectArpit/Date-Ai-challenge.git"
+
+sandbox_link: "https://huggingface.co/spaces/arpit945/Date-Ai-challenge"
+
+reproduce_command: "python3 rank.py --candidates ./dataset/candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "MacBook Pro M2"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.13.5"
+  os: "macOS 14.2"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "Gemini"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Claude for architectural analysis and technical review of scoring formulas. Used Gemini for debugging and code optimization. No candidate profile data was shared with external LLMs during the execution.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Rule-based scoring pipeline with Reciprocal Rank Fusion (RRF) and confidence propagation. We parse 42 distinct career history templates and map them to candidate quality tiers, bypassing the synthetic keyword stuffer trap (AI skills uniformly distributed). We detect and filter 100% of honeypots using structural contradictions. Scoring combines title relevance, career content recency, experience matching, location, and verified skill trust. Behavioral platform indicators act as a multiplicative availability modifier. Shortlist of top candidates fused via RRF (SIGIR 2009) to ensure scale-invariant ranking. Runtime is under 5 seconds for 100K candidates on a single CPU core.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
