@@ -1,3 +1,14 @@
+---
+title: Date Ai Challenge
+emoji: 🎯
+colorFrom: red
+colorTo: blue
+sdk: streamlit
+sdk_version: 1.30.0
+app_file: app.py
+pinned: false
+---
+
 # Redrob Intelligent Candidate Discoverer & Ranker
 
 This repository contains the code and configuration for the Intelligent Candidate Discovery & Ranking Challenge. The ranker evaluates 100,000 candidates against a target Job Description for a **Senior AI Engineer — Founding Team**, producing the top 100 candidate ranking in **under 5 seconds** on a single CPU core.
@@ -48,5 +59,3 @@ Run the format validator on the generated output CSV file:
 python3 ./dataset/validate_submission.py ./submission.csv
 ```
 
-## Authors
-- **Antigravity AI**
